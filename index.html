@@ -3,186 +3,399 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Politique de confidentialité de l’application Gestion Recettes &amp; Coûts.">
-  <title>Politique de confidentialité – Gestion Recettes &amp; Coûts</title>
+  <meta name="description" content="Politique de confidentialité de l’application Gestion Recettes & Coûts.">
+  <meta name="color-scheme" content="light">
+  <title>Politique de confidentialité — Gestion Recettes &amp; Coûts</title>
   <style>
     :root {
-      color-scheme: light;
-      --background: #f4f7f5;
+      --green-950: #0f3f35;
+      --green-800: #17624f;
+      --green-100: #eaf4f0;
+      --gold: #d8ad45;
+      --text: #20302c;
+      --muted: #61706b;
+      --border: #d9e4df;
       --surface: #ffffff;
-      --text: #17312b;
-      --muted: #536b65;
-      --accent: #0f624f;
-      --border: #d7e2de;
+      --background: #f4f7f5;
+      --shadow: 0 18px 50px rgba(15, 63, 53, 0.10);
     }
 
     * {
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 32px 16px;
-      background: var(--background);
-      color: var(--text);
-      font-family: "Segoe UI", Arial, sans-serif;
-      font-size: 17px;
-      line-height: 1.65;
+    html {
+      scroll-behavior: smooth;
     }
 
-    main {
-      width: min(900px, 100%);
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--green-950);
+      color: #fff;
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .header-inner,
+    main,
+    footer {
+      width: min(960px, calc(100% - 36px));
       margin: 0 auto;
-      padding: clamp(24px, 5vw, 56px);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      box-shadow: 0 14px 40px rgb(18 55 46 / 8%);
+    }
+
+    .header-inner {
+      padding: 48px 0 42px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 22px;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 46px;
+      height: 46px;
+      place-items: center;
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      background: #fff;
+      color: var(--green-950);
+      font-size: 23px;
     }
 
     h1 {
-      margin: 0 0 8px;
-      color: var(--accent);
-      font-size: clamp(1.8rem, 4vw, 2.6rem);
-      line-height: 1.2;
-    }
-
-    h2 {
-      margin: 36px 0 8px;
-      color: var(--accent);
-      font-size: 1.25rem;
-    }
-
-    p {
-      margin: 10px 0;
+      max-width: 760px;
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.35rem);
+      line-height: 1.1;
+      letter-spacing: -0.035em;
     }
 
     .updated {
-      margin-bottom: 32px;
-      color: var(--muted);
+      margin: 18px 0 0;
+      color: #d7e8e2;
+    }
+
+    main {
+      margin-top: 38px;
+      margin-bottom: 38px;
+      padding: clamp(26px, 5vw, 56px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .summary {
+      margin: 0 0 40px;
+      padding: 20px 22px;
+      border-left: 5px solid var(--green-800);
+      border-radius: 10px;
+      background: var(--green-100);
+      color: #294b42;
+    }
+
+    section + section {
+      margin-top: 38px;
+      padding-top: 34px;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: var(--green-950);
+      font-size: 1.35rem;
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
     }
 
     a {
-      color: var(--accent);
+      color: var(--green-800);
+      font-weight: 600;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--green-950);
+    }
+
+    .contact {
+      display: inline-block;
       overflow-wrap: anywhere;
     }
 
     footer {
-      margin-top: 44px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
+      padding: 0 0 38px;
       color: var(--muted);
-      font-size: 0.95rem;
+      text-align: center;
+      font-size: 0.94rem;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        font-size: 16px;
+      }
+
+      .header-inner {
+        padding: 34px 0 30px;
+      }
+
+      main {
+        width: min(100% - 20px, 960px);
+        margin-top: 20px;
+        padding: 24px 20px;
+        border-radius: 16px;
+      }
+
+      section + section {
+        margin-top: 30px;
+        padding-top: 27px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        font-size: 11pt;
+      }
+
+      header {
+        background: #fff;
+        color: #000;
+        border-bottom: 2px solid #000;
+      }
+
+      .updated {
+        color: #333;
+      }
+
+      main {
+        width: 100%;
+        margin: 0;
+        padding: 24px 0;
+        border: 0;
+        box-shadow: none;
+      }
+
+      footer {
+        width: 100%;
+      }
     }
   </style>
 </head>
 <body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">▦</span>
+        <span>Gestion Recettes &amp; Coûts</span>
+      </div>
+      <h1>Politique de confidentialité</h1>
+      <p class="updated">Dernière mise à jour : 23 juillet 2026</p>
+    </div>
+  </header>
+
   <main>
-    <h1>Politique de confidentialité</h1>
-    <p><strong>Gestion Recettes &amp; Coûts</strong></p>
-    <p class="updated">Dernière mise à jour : 18 juillet 2026</p>
-
-    <h2>1. Responsable</h2>
-    <p>
-      Gestion Recettes &amp; Coûts est une application développée par Bruno Roussel.
-    </p>
-    <p>
-      Contact :
-      <a href="mailto:brc.inventory.studio@protonmail.com">brc.inventory.studio@protonmail.com</a>
+    <p class="summary">
+      Gestion Recettes &amp; Coûts privilégie le stockage local. Le développeur ne reçoit
+      pas automatiquement les recettes, ingrédients, tarifs, photos ou sauvegardes
+      enregistrés dans l’application.
     </p>
 
-    <h2>2. Données enregistrées localement</h2>
-    <p>
-      L’application permet à l’utilisateur d’enregistrer des recettes, des ingrédients,
-      des tarifs, des paramètres, des photos, des sauvegardes et des préférences.
-    </p>
-    <p>
-      Ces informations sont enregistrées localement sur l’ordinateur de l’utilisateur.
-      Les sauvegardes et les fichiers exportés sont créés uniquement à sa demande,
-      dans les emplacements qu’il choisit.
-    </p>
-    <p>
-      Le développeur ne reçoit pas automatiquement ces données. L’application ne les
-      vend pas et ne les utilise pas à des fins publicitaires ou de profilage.
-    </p>
+    <section aria-labelledby="responsable">
+      <h2 id="responsable">1. Responsable</h2>
+      <p>Gestion Recettes &amp; Coûts est une application développée par Bruno Roussel.</p>
+      <p>
+        Contact :
+        <a class="contact" href="mailto:brc.inventory.studio@protonmail.com">brc.inventory.studio@protonmail.com</a>
+      </p>
+    </section>
 
-    <h2>3. Microsoft Store</h2>
-    <p>
-      L’application utilise les services du Microsoft Store uniquement pour vérifier
-      la licence, la période d’évaluation et l’achat de l’application.
-    </p>
-    <p>
-      Les informations relatives au compte Microsoft, au paiement et à l’achat sont
-      traitées directement par Microsoft conformément à sa propre politique de
-      confidentialité. L’application reçoit uniquement les informations nécessaires
-      pour déterminer l’état de la licence. Le développeur n’a pas accès aux coordonnées
-      bancaires ni aux informations de paiement de l’utilisateur.
-    </p>
+    <section aria-labelledby="local">
+      <h2 id="local">2. Données enregistrées localement</h2>
+      <p>
+        L’application permet à l’utilisateur d’enregistrer des recettes, des ingrédients,
+        des tarifs, des paramètres, des photos, des listes de courses, des sauvegardes et
+        des préférences.
+      </p>
+      <p>
+        Ces informations sont enregistrées localement sur l’ordinateur de l’utilisateur.
+        Les sauvegardes et les fichiers exportés sont créés uniquement à sa demande, dans
+        les emplacements qu’il choisit.
+      </p>
+      <p>
+        Le développeur ne reçoit pas automatiquement ces données. L’application ne les
+        vend pas et ne les utilise pas à des fins publicitaires ou de profilage.
+      </p>
+    </section>
 
-    <h2>4. Photos et fichiers choisis par l’utilisateur</h2>
-    <p>
-      Les photos associées aux recettes sont sélectionnées volontairement par
-      l’utilisateur et enregistrées localement. Elles ne sont pas envoyées au développeur.
-    </p>
-    <p>
-      Les fichiers PDF et les autres exports sont créés uniquement à la demande de
-      l’utilisateur et dans l’emplacement qu’il choisit.
-    </p>
+    <section aria-labelledby="assistant-ia">
+      <h2 id="assistant-ia">3. Fonction d’assistance à l’intelligence artificielle</h2>
+      <p>
+        L’application propose une fonction permettant de préparer une demande textuelle
+        structurée destinée à être utilisée avec un service d’intelligence artificielle
+        choisi par l’utilisateur.
+      </p>
+      <p>
+        Cette fonction copie uniquement le texte préparé dans le presse-papiers de
+        l’ordinateur. L’application n’intègre aucun modèle d’intelligence artificielle et
+        ne transmet automatiquement aucune recette, donnée personnelle ou autre
+        information à un service d’intelligence artificielle.
+      </p>
+      <p>
+        L’utilisateur décide lui-même d’ouvrir le service de son choix et d’y coller le
+        texte copié. L’utilisation du service externe choisi reste soumise à ses propres
+        conditions d’utilisation et à sa propre politique de confidentialité.
+      </p>
+    </section>
 
-    <h2>5. Communications avec le support</h2>
-    <p>
-      Si l’utilisateur contacte volontairement le support par courrier électronique,
-      son adresse électronique et le contenu de son message sont utilisés uniquement
-      pour traiter sa demande et lui répondre.
-    </p>
+    <section aria-labelledby="presse-papiers">
+      <h2 id="presse-papiers">4. Presse-papiers</h2>
+      <p>
+        Lorsque l’utilisateur utilise une fonction de copie, l’application place
+        uniquement le texte demandé dans le presse-papiers de l’ordinateur.
+      </p>
+      <p>
+        Le contenu du presse-papiers n’est pas envoyé au développeur. L’utilisateur reste
+        libre de le coller dans l’application ou le service de son choix.
+      </p>
+    </section>
 
-    <h2>6. Conservation et suppression</h2>
-    <p>
-      L’utilisateur conserve le contrôle de ses données locales. Il peut modifier ou
-      supprimer ses recettes, ingrédients, photos, tarifs, sauvegardes et fichiers exportés.
-    </p>
-    <p>
-      Les sauvegardes et les fichiers placés dans un dossier choisi par l’utilisateur
-      restent présents jusqu’à ce que celui-ci les supprime.
-    </p>
+    <section aria-labelledby="store">
+      <h2 id="store">5. Microsoft Store</h2>
+      <p>
+        L’application utilise les services du Microsoft Store uniquement pour vérifier la
+        licence, la période d’évaluation et l’achat de l’application.
+      </p>
+      <p>
+        Les informations relatives au compte Microsoft, au paiement et à l’achat sont
+        traitées directement par Microsoft conformément à sa propre politique de
+        confidentialité. L’application reçoit uniquement les informations nécessaires
+        pour déterminer l’état de la licence.
+      </p>
+      <p>
+        Le développeur n’a pas accès aux coordonnées bancaires ni aux informations de
+        paiement de l’utilisateur.
+      </p>
+    </section>
 
-    <h2>7. Partage des données</h2>
-    <p>
-      Le développeur ne vend et ne loue aucune donnée personnelle. Les seules informations
-      traitées par des services externes sont celles nécessaires au fonctionnement du
-      Microsoft Store ou celles transmises volontairement lorsque l’utilisateur contacte
-      le support par courrier électronique.
-    </p>
+    <section aria-labelledby="photos">
+      <h2 id="photos">6. Photos et fichiers choisis par l’utilisateur</h2>
+      <p>
+        Les photos associées aux recettes sont sélectionnées volontairement par
+        l’utilisateur et enregistrées localement. Elles ne sont pas envoyées au
+        développeur.
+      </p>
+      <p>
+        Les fichiers PDF et les autres exports sont créés uniquement à la demande de
+        l’utilisateur et dans l’emplacement qu’il choisit.
+      </p>
+    </section>
 
-    <h2>8. Sécurité</h2>
-    <p>
-      L’application limite le traitement aux informations nécessaires à son fonctionnement.
-      Les données principales sont conservées localement sur l’ordinateur de l’utilisateur.
-      L’utilisateur reste responsable de la protection de son ordinateur et de ses sauvegardes.
-    </p>
+    <section aria-labelledby="support">
+      <h2 id="support">7. Communications avec le support</h2>
+      <p>
+        Si l’utilisateur contacte volontairement le support par courrier électronique,
+        son adresse électronique et le contenu de son message sont utilisés uniquement
+        pour traiter sa demande et lui répondre.
+      </p>
+    </section>
 
-    <h2>9. Enfants</h2>
-    <p>
-      L’application n’est pas spécialement destinée aux enfants et ne collecte pas
-      volontairement de données concernant des enfants.
-    </p>
+    <section aria-labelledby="conservation">
+      <h2 id="conservation">8. Conservation et suppression</h2>
+      <p>
+        L’utilisateur conserve le contrôle de ses données locales. Il peut modifier ou
+        supprimer ses recettes, ingrédients, photos, tarifs, listes de courses,
+        sauvegardes et fichiers exportés.
+      </p>
+      <p>
+        Les sauvegardes et les fichiers placés dans un dossier choisi par l’utilisateur
+        restent présents jusqu’à ce que celui-ci les supprime.
+      </p>
+      <p>
+        La suppression de l’application ne supprime pas nécessairement les sauvegardes et
+        les fichiers exportés dans des dossiers choisis par l’utilisateur.
+      </p>
+    </section>
 
-    <h2>10. Modification de la politique</h2>
-    <p>
-      Cette politique pourra être mise à jour afin de refléter les évolutions de
-      l’application ou les obligations légales. La date de dernière mise à jour sera
-      indiquée en haut de cette page.
-    </p>
+    <section aria-labelledby="partage">
+      <h2 id="partage">9. Partage des données</h2>
+      <p>Le développeur ne vend et ne loue aucune donnée personnelle.</p>
+      <p>
+        Les seules informations traitées par des services externes sont celles
+        nécessaires au fonctionnement du Microsoft Store, celles transmises
+        volontairement lorsque l’utilisateur contacte le support par courrier
+        électronique, ou celles que l’utilisateur choisit lui-même de coller dans un
+        service externe.
+      </p>
+      <p>
+        L’application ne transmet pas automatiquement au développeur les recettes,
+        ingrédients, tarifs, photos ou listes de courses.
+      </p>
+    </section>
 
-    <h2>11. Contact</h2>
-    <p>
-      Pour toute question concernant cette politique ou le traitement des données :
-      <a href="mailto:brc.inventory.studio@protonmail.com">brc.inventory.studio@protonmail.com</a>
-    </p>
+    <section aria-labelledby="securite">
+      <h2 id="securite">10. Sécurité</h2>
+      <p>
+        L’application limite le traitement aux informations nécessaires à son
+        fonctionnement. Les données principales sont conservées localement sur
+        l’ordinateur de l’utilisateur.
+      </p>
+      <p>
+        L’utilisateur reste responsable de la protection de son ordinateur, de ses
+        sauvegardes, de ses fichiers exportés et des informations qu’il choisit de
+        transmettre à des services externes.
+      </p>
+    </section>
 
-    <footer>
-      © 2026 Bruno Roussel — Gestion Recettes &amp; Coûts
-    </footer>
+    <section aria-labelledby="enfants">
+      <h2 id="enfants">11. Enfants</h2>
+      <p>
+        L’application n’est pas spécialement destinée aux enfants et ne collecte pas
+        volontairement de données concernant des enfants.
+      </p>
+    </section>
+
+    <section aria-labelledby="modification">
+      <h2 id="modification">12. Modification de la politique</h2>
+      <p>
+        Cette politique pourra être mise à jour afin de refléter les évolutions de
+        l’application ou les obligations légales. La date de dernière mise à jour sera
+        indiquée en haut de cette page.
+      </p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">13. Contact</h2>
+      <p>Pour toute question concernant cette politique ou le traitement des données :</p>
+      <p>
+        <a class="contact" href="mailto:brc.inventory.studio@protonmail.com">brc.inventory.studio@protonmail.com</a>
+      </p>
+    </section>
   </main>
+
+  <footer>
+    © 2026 Bruno Roussel — Gestion Recettes &amp; Coûts
+  </footer>
 </body>
 </html>
